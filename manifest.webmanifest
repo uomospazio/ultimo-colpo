@@ -1,0 +1,20 @@
+{
+  "name": "Ultimo Colpo",
+  "short_name": "Ultimo Colpo",
+  "description": "Tamburo virtuale da sei colpi per giochi da tavolo.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071c16",
+  "theme_color": "#0a291f",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

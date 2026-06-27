@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a291f" />
+    <meta
+      name="description"
+      content="Un tamburo virtuale da sei colpi per accompagnare il tuo gioco da tavolo."
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Ultimo Colpo</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <button
+          class="icon-button"
+          id="soundButton"
+          type="button"
+          aria-label="Disattiva suoni"
+          aria-pressed="true"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Zm4.5 4.3a4 4 0 0 1 0 5.4M18 7a7 7 0 0 1 0 10" />
+          </svg>
+        </button>
+      </header>
+
+      <section class="game-area" aria-label="Tamburo del revolver">
+        <div class="probability" id="probability">
+          <span>Probabilità</span>
+          <strong id="probabilityValue">0%</strong>
+        </div>
+
+        <div class="cylinder-wrap" id="cylinderWrap">
+          <div class="cylinder" id="cylinder">
+            <button class="chamber chamber-1" type="button" data-index="0" aria-label="Camera 1, vuota">
+              <span></span>
+            </button>
+            <button class="chamber chamber-2" type="button" data-index="1" aria-label="Camera 2, vuota">
+              <span></span>
+            </button>
+            <button class="chamber chamber-3" type="button" data-index="2" aria-label="Camera 3, vuota">
+              <span></span>
+            </button>
+            <button class="chamber chamber-4" type="button" data-index="3" aria-label="Camera 4, vuota">
+              <span></span>
+            </button>
+            <button class="chamber chamber-5" type="button" data-index="4" aria-label="Camera 5, vuota">
+              <span></span>
+            </button>
+            <button class="chamber chamber-6" type="button" data-index="5" aria-label="Camera 6, vuota">
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls">
+        <button class="primary-button" id="primaryButton" type="button" disabled>
+          <span id="primaryButtonText">Carica</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </button>
+      </section>
+    </main>
+
+    <div
+      class="result-overlay"
+      id="resultOverlay"
+      aria-hidden="true"
+      aria-label="Tocca per continuare"
+      tabindex="-1"
+    >
+      <div class="result-glow" aria-hidden="true"></div>
+      <div class="result-content" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+        <div class="result-icon" aria-hidden="true"></div>
+        <p class="result-kicker" id="resultKicker"></p>
+        <h2 id="resultTitle"></h2>
+        <p id="resultText"></p>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
