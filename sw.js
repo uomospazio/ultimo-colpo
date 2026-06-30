@@ -1,4 +1,4 @@
-const CACHE_NAME = "ultimo-colpo-v17";
+const CACHE_NAME = "ultimo-colpo-v22";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -9,6 +9,7 @@ const APP_FILES = [
   "./assets/cylinder-centered.png",
   "./assets/bullet.png",
   "./assets/poker-table.png",
+  "./assets/game-title.png",
   "./assets/round-insert.mp3",
 ];
 
