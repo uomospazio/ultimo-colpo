@@ -224,8 +224,10 @@ function startGame() {
 
   playClick();
   playCylinderSpin();
+  document.body.classList.add("is-spinning");
   cylinder.classList.add("spinning");
   spinTimer = setTimeout(() => {
+    document.body.classList.remove("is-spinning");
     cylinder.classList.remove("spinning");
     primaryButtonText.textContent = "Spara";
     primaryButton.disabled = false;
@@ -285,6 +287,7 @@ function resetGame() {
 
   resultOverlay.classList.remove("visible", "bang");
   resultOverlay.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("is-spinning");
   cylinder.classList.remove("spinning");
   primaryButtonText.textContent = "Carica";
 

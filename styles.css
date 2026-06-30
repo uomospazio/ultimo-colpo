@@ -34,6 +34,10 @@ body {
     url("assets/poker-table.png") center / cover no-repeat fixed;
 }
 
+body.is-spinning {
+  background-attachment: scroll;
+}
+
 button {
   color: inherit;
   font: inherit;
@@ -147,6 +151,8 @@ button:focus-visible {
 }
 
 .cylinder.spinning {
+  backface-visibility: hidden;
+  will-change: transform;
   animation: cylinder-spin 1.05s cubic-bezier(0.2, 0.8, 0.25, 1);
 }
 
@@ -425,8 +431,8 @@ button:focus-visible {
 }
 
 @keyframes cylinder-spin {
-  from { transform: rotate(30deg); }
-  to { transform: rotate(750deg); }
+  from { transform: translateZ(0) rotate(30deg); }
+  to { transform: translateZ(0) rotate(750deg); }
 }
 
 @media (min-width: 700px) {
